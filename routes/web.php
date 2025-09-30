@@ -6,6 +6,8 @@ use Illuminate\Support\Facades\Route;
 
 
 Route::get('/', [HomeController::class, 'index'])->name('home');
+Route::get('/book-demo', [HomeController::class, 'booking'])->name('demo.form');
+Route::post('/book-demo', [HomeController::class, 'demoSubmit'])->name('demo.submit');
 
 Route::get('/dashboard', function () {
     return view('dashboard');

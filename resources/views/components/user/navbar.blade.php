@@ -17,7 +17,7 @@
         <!-- Actions -->
         <div class="hidden md:flex space-x-4 items-center">
             <a href="{{ route('login') }}" class="text-gray-700 hover:text-purple-600 font-medium">Login</a>
-            <a href="#" class="bg-purple-600 text-white px-6 py-3 rounded-lg hover:bg-purple-700 font-medium transition-colors">Book a Demo</a>
+            <a href="{{ route('demo.form') }}" class="bg-purple-600 text-white px-6 py-3 rounded-lg hover:bg-purple-700 font-medium transition-colors">Book a Demo</a>
         </div>
 
         <!-- Mobile Hamburger -->
